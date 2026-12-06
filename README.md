@@ -57,24 +57,28 @@
 | 年齡分組 | 分組標籤與實際區間差一歲 | 待修正 |
 | 模型評估 | 不平衡資料以 accuracy 為主要指標；Logistic Regression 的預測輸出用錯尺度 | 待修正 |
 | 前處理順序 | 先插補再切分資料，測試集資訊流入訓練過程 | 待修正 |
-
-詳細的檢查過程與決策，記錄在專案日誌中。
+| 程式可重現性 | v1 程式讀取的是自行新增欄位的資料檔，且使用本機絕對路徑，目前無法直接執行 | 待修正 |
 
 ## 專案結構
 
 ```
-bank-marketing/
+Bank_Marketing/
 ├── README.md
-├── PROJECT_LOG.md        # 專案日誌：進度、發現、決策、待辦
-├── data/                 # 不上傳原始資料，請從 UCI 下載
-├── R/                    # 分析程式
-└── reports/              # v1 課程報告（PDF）
+├── data/                          # 原始資料，不上傳，請從 UCI 下載
+│   ├── bank-additional-full.csv
+│   └── bank-additional-names.txt
+├── Bank marketing.R               # v1 分析程式
+├── Bank Marketing Report.pdf      # v1 課程分析報告（PDF）
+└── Dataset Introduction.pdf       # v1 資料集介紹
 ```
 
-## 參考資料
+## 資料來源與引用
 
-- Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision Support Systems*, 62, 22–31.
-- UCI Machine Learning Repository: Bank Marketing.
+資料來自 UCI Machine Learning Repository。
+
+- 資料集：Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
+- 依資料集作者要求引用：Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision Support Systems*, 62, 22–31.
+
 
 ## 作者
 
